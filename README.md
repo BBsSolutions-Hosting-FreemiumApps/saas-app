@@ -36,12 +36,13 @@ src/
 
 ## Plans (quarterly)
 
-- Starter — €54 / quarter
-- Pro — €99 / quarter
-- Business — €123 / quarter
-- Trial — €14
+- 1 App — €54 / quarter
+- 2 Apps — €99 / quarter
+- 3 Apps — €123 / quarter
+- 14-Day All-Access Pass — €14 one-time
 
-Each plan maps to a Stripe recurring-quarterly price ID via env vars.
+Each plan maps to a Stripe price ID via env vars (recurring quarterly for
+the app plans, one-time for the trial pass).
 
 ## Local development
 
