@@ -13,7 +13,7 @@
     "db:studio": "drizzle-kit studio"
   },
   "dependencies": {
-    "drizzle-orm": "^0.44.1",
+    "drizzle-orm": "^0.45.2",
     "next": "^15.3.3",
     "next-auth": "5.0.0-beta.29",
     "pg": "^8.16.0",
