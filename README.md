@@ -15,6 +15,10 @@ Minimal, clean boilerplate intended for later refactoring.
 
 ## Folder architecture
 
+![Preview](preview.png)
+
+
+
 ```
 src/
   app/                  # routes (App Router)
